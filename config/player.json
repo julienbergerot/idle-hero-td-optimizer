@@ -1,0 +1,136 @@
+{
+  "_comment": "Read from the in-game stat screen with NO heroes on the map (screenshots.png). Chances are percentages as displayed. Amounts are converted to multipliers: a displayed '+659%' becomes 7.59.",
+  "_source": "screenshots.png, no heroes on map",
+  "damage": {
+    "_display": "Damage Bonus +1.25E+147%, Crit Chance +127%, Crit Damage +3772%, Super Crit Chance +65%, Super Crit Damage +659%, Ultra Crit Chance +38%, Ultra Crit Damage +31100%",
+    "base_multiplier": 1.25e+145,
+    "crit_chance": 127.0,
+    "crit_damage": 38.72,
+    "super_chance": 65.0,
+    "super_amount": 7.59,
+    "ultra_chance": 38.0,
+    "ultra_amount": 312.0
+  },
+  "gold": {
+    "_display": "Gold Bonus +6.09E+145%, Super Chance +45%, Super Amount +1798%, Ultra Chance +48%, Ultra Amount +93500%, Boss Gold +400%",
+    "_extra": "Off-panel sources, each its own multiplier (chances add): A = +100% super amount, +10% super chance, +100% ultra amount, +10% ultra chance, +100% gold bonus; B = +500% kill gold, +250% boss gold, +25% super chance, +100% ultra amount, +10% ultra chance",
+    "_panel": "base_multiplier 6.09e143, super 45% / x18.98, ultra 48% / x936, boss x5",
+    "base_multiplier": 7.308e+144,
+    "super_chance": 80.0,
+    "super_amount": 37.96,
+    "ultra_chance": 68.0,
+    "ultra_amount": 3744.0,
+    "base_boss_multiplier": 17.5
+  },
+  "exp": {
+    "_display": "Exp Bonus (Base) +37.28M, Exp Bonus (%) +28870%, Super Chance +60% panel +100% other = 160%, Super Amount +955% panel x +519% other = x65.29, Ultra Chance +38%, Ultra Amount +2000%, Boss Exp +400%",
+    "_check": "Effective Kill Exp = 37.28e6 * 289.7 = 10.80B, matches the in-game readout",
+    "base_rank_exp": 37280000.0,
+    "base_multiplier": 289.7,
+    "super_chance": 160.0,
+    "super_amount": 65.3045,
+    "ultra_chance": 38.0,
+    "ultra_amount": 21.0,
+    "base_boss_multiplier": 5.0
+  },
+  "energy": {
+    "_display": "Energy Income +543, Super Chance +30% panel +100% other = 130%, Super Amount +322% panel x +519% other = x26.12, Ultra Chance +48%, Ultra Amount +6200%",
+    "base_energy_income": 543.0,
+    "base_multiplier": 1.0,
+    "power_mage_base": 1.0,
+    "super_chance": 130.0,
+    "super_amount": 26.1218,
+    "ultra_chance": 48.0,
+    "ultra_amount": 63.0
+  },
+  "modifiers": {
+    "_measured": "final.png showed synergies x2.50 and milestones x4.00, i.e. 1.16 and 1.88 with 8 stacks. Tier VII x1.76 (+76%). Verified: Ballista IX ultra exp chance 3x10%x2.50 = 75.00 exactly matches the game.",
+    "_note": "The game TRUNCATES displayed percentages (105.60 shows as 105).",
+    "_stacks": "Exp: one x1.10 source (milestones AND synergies) per hero copy at rank >= 4500. Gold/damage/energy teams are all rank 5000, so a fixed 10 (`stacks`). Exp teams must also equip an item on a rank >= 1000 hero, which costs a slot unless a hero ranked 1000-4499 holds it. Bases read with no heroes on the map.",
+    "stacks": 10,
+    "stack_min_rank": 4500,
+    "exp_item_min_rank": 1000,
+    "synergy_pct": [
+      16.0
+    ],
+    "synergy_stack_pct": 10.0,
+    "milestone_pct": [
+      88.0
+    ],
+    "milestone_stack_pct": 10.0,
+    "synergy_tier_pct": {
+      "V": 115.0,
+      "VI": 115.0,
+      "VII": 76.0
+    },
+    "per_hero": {
+      "_note": "per-hero attribute scaling",
+      "ranger": {
+        "milestone_pct": 50.0,
+        "partner_discount": 1,
+        "synergy_pct": 25.0
+      },
+      "ballista": {
+        "milestone_pct": 50.0,
+        "partner_discount": 1,
+        "synergy_pct": 25.0
+      },
+      "ninja": {
+        "milestone_pct": 50.0,
+        "synergy_pct": 15.0
+      },
+      "arbalest": {
+        "partner_discount": 1,
+        "milestone_pct": 50.0,
+        "synergy_pct": 25.0
+      },
+      "militia": {
+        "partner_discount": 1
+      },
+      "viking": {
+        "partner_discount": 1
+      },
+      "wizard": {
+        "partner_discount": 1
+      },
+      "veteran": {
+        "partner_discount": 1,
+        "milestone_pct": 50.0,
+        "synergy_pct": 25.0
+      },
+      "archer": {
+        "milestone_pct": 50.0,
+        "synergy_pct": 20.0
+      },
+      "rogue": {
+        "partner_discount": 1,
+        "milestone_pct": 40.0,
+        "_kill_gold_pct": 4500.0
+      },
+      "paladin": {
+        "partner_discount": 1,
+        "_kill_gold_pct": 3600.0
+      },
+      "hunter": {
+        "partner_discount": 1,
+        "_personal_kill_gold": "x97525 (x3901 from +390000%, then x25)",
+        "_kill_gold_pct": 0.0
+      },
+      "sovereign": {
+        "partner_discount": 1,
+        "milestone_pct": 10.0,
+        "_kill_gold_pct": 300.0
+      },
+      "peacekeeper": {
+        "partner_discount": 1
+      },
+      "_kill_gold": "Per-hero kill gold upgrades, recorded for what-if comparisons only: the leading underscore keeps them out of every calculation.",
+      "sorcerer": {
+        "_kill_gold_pct": 600.0
+      },
+      "elementalist": {
+        "_kill_gold_pct": 600.0
+      }
+    }
+  }
+}

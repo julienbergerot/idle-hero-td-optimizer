@@ -1,0 +1,49 @@
+{
+  "_comment": "Copy to config/player.json and fill from the in-game stat screen. Chances are percentages (e.g. 140 means 140%). Amounts are multipliers where 1.0 means no bonus - a bare super hit is already worth 3x.",
+  "damage": {
+    "base_multiplier": 1.0,
+    "crit_chance": 0.0,
+    "crit_damage": 1.0,
+    "super_chance": 0.0,
+    "super_amount": 1.0,
+    "ultra_chance": 0.0,
+    "ultra_amount": 1.0
+  },
+  "gold": {
+    "base_multiplier": 1.0,
+    "super_chance": 0.0,
+    "super_amount": 1.0,
+    "ultra_chance": 0.0,
+    "ultra_amount": 1.0
+  },
+  "exp": {
+    "base_rank_exp": 1.0,
+    "super_chance": 0.0,
+    "super_amount": 1.0,
+    "ultra_chance": 0.0,
+    "ultra_amount": 1.0
+  },
+  "energy": {
+    "base_energy_income": 1.0,
+    "power_mage_base": 1.0,
+    "super_chance": 0.0,
+    "super_amount": 1.0,
+    "ultra_chance": 0.0,
+    "ultra_amount": 1.0
+  },
+  "modifiers": {
+    "_note": "each entry is an independent multiplier, not a summed percentage",
+    "stacks": 0,
+    "synergy_pct": [],
+    "synergy_stack_pct": 0.0,
+    "milestone_pct": [],
+    "milestone_stack_pct": 0.0,
+    "synergy_tier_pct": {},
+    "per_hero": {
+      "ballista": {
+        "synergy_pct": 0.0,
+        "milestone_pct": 0.0
+      }
+    }
+  }
+}

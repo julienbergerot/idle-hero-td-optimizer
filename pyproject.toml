@@ -1,0 +1,33 @@
+[project]
+name = "ihtd"
+version = "0.1.0"
+description = "Team composition analysis for Idle Hero TD: synergy & milestone bonus calculator"
+readme = "README.md"
+authors = [
+    { name = "Julien Bergerot", email = "julien.bergerot@polytechnique.edu" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+ihtd = "ihtd:main"
+ihtd-search = "ihtd:search_main"
+
+[build-system]
+requires = ["uv_build>=0.9.28,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,242 @@
+{
+  "killExp": {
+    "name": "Rank Exp",
+    "family": "exp",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "expSuperChance": {
+    "name": "Super Exp Chance",
+    "family": "exp",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "expSuperAmount": {
+    "name": "Super Exp Amount",
+    "family": "exp",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "expUltraChance": {
+    "name": "Ultra Exp Chance",
+    "family": "exp",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "expUltraAmount": {
+    "name": "Ultra Exp Amount",
+    "family": "exp",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "bossExp": {
+    "name": "Boss Exp",
+    "family": "exp",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "battlepassExp": {
+    "name": "Battlepass Exp",
+    "family": "exp",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "killGold": {
+    "name": "Kill Gold",
+    "family": "gold",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "goldSuperChance": {
+    "name": "Super Gold Chance",
+    "family": "gold",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "goldSuperAmount": {
+    "name": "Super Gold Amount",
+    "family": "gold",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "goldUltraChance": {
+    "name": "Ultra Gold Chance",
+    "family": "gold",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "goldUltraAmount": {
+    "name": "Ultra Gold Amount",
+    "family": "gold",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "bossGold": {
+    "name": "Boss Gold",
+    "family": "gold",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "goblinHoarderGold": {
+    "name": "Goblin Hoarder Gold",
+    "family": "gold",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "energyIncome": {
+    "name": "Energy Income",
+    "family": "energy",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "energySuperChance": {
+    "name": "Super Energy Chance",
+    "family": "energy",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "energySuperAmount": {
+    "name": "Super Energy Amount",
+    "family": "energy",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "energyUltraChance": {
+    "name": "Ultra Energy Chance",
+    "family": "energy",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "energyUltraAmount": {
+    "name": "Ultra Energy Amount",
+    "family": "energy",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "powerMageEnergy": {
+    "name": "Power Mage Energy",
+    "family": "mage_energy",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "damage": {
+    "name": "Damage",
+    "family": "damage",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "bossDmg": {
+    "name": "Boss Damage",
+    "family": "damage",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "ultraBossDmg": {
+    "name": "Ultra Boss Damage",
+    "family": "damage",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "critChance": {
+    "name": "Crit Chance",
+    "family": "crit",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "critDmg": {
+    "name": "Crit Damage",
+    "family": "crit",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "superCritChance": {
+    "name": "Super Crit Chance",
+    "family": "crit",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "superCritDmg": {
+    "name": "Super Crit Damage",
+    "family": "crit",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "ultraCritChance": {
+    "name": "Ultra Crit Chance",
+    "family": "crit",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "ultraCritDmg": {
+    "name": "Ultra Crit Damage",
+    "family": "crit",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "attSpeed": {
+    "name": "Attack Speed",
+    "family": "attack_speed",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "skillPower": {
+    "name": "Skill Power",
+    "family": "skill",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "skillCd": {
+    "name": "Skill Cooldown",
+    "family": "skill",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "skillDuration": {
+    "name": "Skill Duration",
+    "family": "skill",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "instantSkillChance": {
+    "name": "Instant Skill Chance",
+    "family": "skill",
+    "role": "chance",
+    "combine": "additive"
+  },
+  "range": {
+    "name": "Range",
+    "family": "misc",
+    "role": "amount",
+    "combine": "multiplicative"
+  },
+  "alienTech": {
+    "name": "Alien Tech",
+    "family": "misc",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "shadowRunes": {
+    "name": "Shadow Runes",
+    "family": "misc",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "instantRagsToRiches": {
+    "name": "Instant Rags to Riches",
+    "family": "misc",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "instantSpell_powerPlant": {
+    "name": "Instant Spell (Power Plant)",
+    "family": "misc",
+    "role": "flat",
+    "combine": "additive"
+  },
+  "instantSpell_timeWarp": {
+    "name": "Instant Spell (Time Warp)",
+    "family": "misc",
+    "role": "flat",
+    "combine": "additive"
+  }
+}
