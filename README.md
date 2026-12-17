@@ -1,7 +1,23 @@
-# ihtd — Idle Hero TD team composition analysis
+# Idle Hero TD — team optimizer
 
-Given a team of 10 heroes, computes the expected **exp**, **gold**, **damage**, **energy**
-and **mage energy** multipliers produced by its synergies and milestones.
+> Finds the best 10-hero team for the mobile game *Idle Hero TD* by scoring **every** legal team exactly, not heuristically.
+
+Given a team of 10 heroes, `ihtd` computes the expected **exp**, **gold**, **damage**, **energy**
+and **mage energy** multipliers produced by its synergies and milestones. `ihtd-search` then
+scans all teams to find the best one for a chosen metric.
+
+## Highlights
+
+- **Exhaustive search, vectorised**: the game data is compiled once into NumPy matrices, so teams are scored in batches at ~4 µs each instead of ~1.8 ms; tens of millions of teams in minutes.
+- **Faithful game model**: additive vs. multiplicative stacking, chance clamping with overflow converted to amount, crit / super / ultra chains. Validated against the in-game stat screen.
+- **Tested**: the fast path and the reference implementation agree to 1e-12 on every metric (pytest, ruff).
+- **Reproducible data**: built from a vendored community dataset, with documented corrections of upstream errors.
+
+**Stack**: Python · NumPy · uv · pytest · ruff
+
+![In-game stat screen used to calibrate the model](screenshots.png)
+
+---
 
 ## Setup
 
